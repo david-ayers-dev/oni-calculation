@@ -1,5 +1,8 @@
 from data import CRITTERS, PLANTS, GEYSERS
 
+def geyser_average_per_cycle(rate_kg_per_cycle, iteration_percent, year_percent):
+    return rate_kg_per_cycle * iteration_percent * year_percent
+
 def calculate_coal_production(critter_type, count):
     key = critter_type.lower().strip().replace(" ", "_")
 
