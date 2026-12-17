@@ -82,6 +82,90 @@ CRITTERS = {
         "excrement_type": "phosphorite",
         "excrement_per_cycle": 9.0,
     },
+    "shine_bug": {
+        "display_name": "Shine Bug",
+        "diet_type": "mass",
+        "unit": "kg",
+        "diet_options": {
+            "phosphorite": 0.2,
+            "pikeapple": 132.8,
+            "pikeapple_skewer": 199.2,
+            "bristle_berry": 265.6,
+            "gristle_berry": 322.0,
+        },
+    },
+    "sun_bug": {
+        "display_name": "Sun Bug",
+        "diet_type": "mass",
+        "unit": "kg",
+        "diet_options": {
+            "phosphorite": 0.2,
+            "mushroom": 600.0,
+            "fried_mushroom": 700.0,
+            "pikeapple_skewer": 500.0,
+            "gristle_berry": 300.0,
+        },
+    },
+    "royal_bug": {
+        "display_name": "Royal Bug",
+        "diet_type": "mass",
+        "unit": "kg",
+        "diet_options": {
+            "phosphorite": 1.0,
+            "fried_mushroom": 2800,
+            "pikeapple_skewer": 1200.0,
+            "pepper_bread": 4000.0,
+            "pincha_peppernut": 1.0,
+            "gristle_berry": 2000.0,
+        },
+    },
+    "coral_bug": {
+        "display_name": "Coral Bug",
+        "diet_type": "mass",
+        "unit": "kg",
+        "diet_options": {
+            "phosphorite": 1.0,
+            "stuffed_berry": 4400.0,
+            "pikeapple_skewer": 1200.0,
+            "bristle_berry": 1600.0,
+            "gristle_berry": 2000.0,
+            "pepper_bread": 4000.0,
+            "fried_mushroom": 2800.0,
+        },
+    },
+    "azure_bug": {
+        "display_name": "Azure Bug",
+        "diet_type": "mass",
+        "unit": "kg",
+        "diet_options": {
+            "phosphorite": 1.0,
+            "refined_phosphorus": 1.0,
+            "pepper_bread": 4000.0,
+            "stuffed_berry": 4400.0,
+        },
+    },
+    "abyss_bug": {
+        "display_name": "Abyss Bug",
+        "diet_type": "mass",
+        "unit": "kg",
+        "diet_options": {
+            "phosphorite": 1.0,
+            "abyssalite": 1.0,
+            "refined_phosphorus": 1.0,
+            "stuffed_berry": 4400.0,
+            "barbeque": 4000.0,
+            "meat": 1600.0,
+        },
+    },
+    "radiant_bug": {
+        "display_name": "Radiant Bug",
+        "diet_type": "mass",
+        "unit": "kg",
+        "diet_options": {
+            "diamond": 1.0,
+            "barbeque": 4000.0,
+        },
+    },
 }
 
 PLANTS = {
