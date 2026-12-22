@@ -1,6 +1,15 @@
 CRITTERS = {
     "hatch": {
         "display_name": "Hatch",
+        "drops": {
+            "meat": {"amount": 3200.0, "unit": "kcal"}
+        },       
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 5.0,
+        "reproduction":{
+            "egg_lay_cycles": 6.0,
+            "incubation_cycles": 20.0,
+        },
         "excrement_type": "coal",
         "excrement_per_cycle": 70.0,
         "diet_options": {
@@ -17,6 +26,15 @@ CRITTERS = {
     },
     "stone_hatch": {
         "display_name": "Stone Hatch",
+        "drops": {
+            "meat": {"amount": 3200.0, "unit": "kcal"}
+        },       
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 5.0,
+        "reproduction":{
+            "egg_lay_cycles": 6.0,
+            "incubation_cycles": 20.0,
+        },
         "excrement_type": "coal",
         "excrement_per_cycle": 70.0,
         "diet_options": {
@@ -29,6 +47,15 @@ CRITTERS = {
     },
     "smooth_hatch": {
         "display_name": "Smooth Hatch",
+        "drops": {
+            "meat": {"amount": 3200.0, "unit": "kcal"}
+        },      
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 5.0,
+        "reproduction":{
+            "egg_lay_cycles": 6.0,
+            "incubation_cycles": 20.0,
+        },
         "excrement_type": "refined_metal",
         "excrement_per_cycle": 75.0,
         "diet_options": {
@@ -37,6 +64,15 @@ CRITTERS = {
     },
     "sage_hatch": {
         "display_name": "Sage Hatch",
+        "drops": {
+            "meat": {"amount": 3200.0, "unit": "kcal"}
+        },       
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 5.0,
+        "reproduction":{
+            "egg_lay_cycles": 6.0,
+            "incubation_cycles": 20.0,
+        },
         "excrement_type": "coal",
         "excrement_per_cycle": 140.0,
         "diet_options": {
@@ -51,6 +87,13 @@ CRITTERS = {
     },
     "drecko": {
         "display_name": "Drecko",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "phosphorite",
         "excrement_per_cycle": 10.0,
         "diet_options": {
@@ -61,6 +104,13 @@ CRITTERS = {
     },
     "glossy_drecko": {
         "display_name": "Glossy Drecko",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "phosphorite",
         "excrement_per_cycle": 9.0,
         "diet_options": {
@@ -70,6 +120,13 @@ CRITTERS = {
     },
     "shine_bug": {
         "display_name": "Shine Bug",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "lux",
         "diet_options": {
             "phosphorite": {"amount": 0.2, "unit": "kg"},
@@ -81,6 +138,13 @@ CRITTERS = {
     },
     "sun_bug": {
         "display_name": "Sun Bug",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "lux",
         "diet_options": {
             "phosphorite": {"amount": 0.2, "unit": "kg"},
@@ -92,6 +156,13 @@ CRITTERS = {
     },
     "royal_bug": {
         "display_name": "Royal Bug",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "lux",
         "diet_options": {
             "phosphorite": {"amount": 1.0, "unit": "kg"},
@@ -104,6 +175,13 @@ CRITTERS = {
     },
     "coral_bug": {
         "display_name": "Coral Bug",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "lux",
         "diet_options": {
             "phosphorite": {"amount": 1.0, "unit": "kg"},
@@ -117,6 +195,13 @@ CRITTERS = {
     },
     "azure_bug": {
         "display_name": "Azure Bug",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "lux",
         "diet_options": {
             "phosphorite": {"amount": 1.0, "unit": "kg"},
@@ -127,6 +212,13 @@ CRITTERS = {
     },
     "abyss_bug": {
         "display_name": "Abyss Bug",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "lux",
         "diet_options": {
             "phosphorite": {"amount": 1.0, "unit": "kg"},
@@ -139,6 +231,13 @@ CRITTERS = {
     },
     "radiant_bug": {
         "display_name": "Radiant Bug",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "lux",
         "diet_options": {
             "diamond": {"amount": 1.0, "unit": "kg"},
@@ -147,6 +246,13 @@ CRITTERS = {
     },
     "pip": {
         "display_name": "Pip",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "dirt",
         "excrement_per_cycle": 20.0,
         "diet_options": {
@@ -157,16 +263,92 @@ CRITTERS = {
             "caviar": {"amount": 1.0, "unit": "kg"},
         },
     },
-    "pip": {
-        "display_name": "Pip",
+    "cuddle_pip": {
+        "display_name": "Cuddle Pip",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
+        "excrement_type": "dirt",
+        "excrement_per_cycle": 12.5,
+        "diet_options": {
+            "arbor_tree": {"amount": 0.12, "unit": "plants"},
+            "thimble_reed": {"amount": 0.25, "unit": "plants"},
+            "bonbon_tree": {"amount": 0.12, "unit": "plants"},
+            "gum_plant": {"amount": 0.05, "unit": "plants"},
+            "caviar": {"amount": 1.0, "unit": "kg"},
+        },
+    },
+    "murpip": {
+        "display_name": "Murpip",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
         "excrement_type": "dirt",
         "excrement_per_cycle": 20.0,
         "diet_options": {
-            "arbor_tree": {"amount": 0.17, "unit": "plants"},
-            "thimble_reed": {"amount": 0.20, "unit": "plants"},
-            "bonbon_tree": {"amount": 0.09, "unit": "plants"},
-            "gum_plant": {"amount": 0.04, "unit": "plants"},
+            "slogo_molt": {"amount": 12.0, "unit": "kg"},
+            "gildgo_molt": {"amount": 20.0, "unit": "kg"},
+            "pokesheel_molt": {"amount": 12.0, "unit": "plants"},
+            "oakshell_molt": {"amount": 20.0, "unit": "plants"},
             "caviar": {"amount": 1.0, "unit": "kg"},
+        },
+    },
+    "pokeshell": {
+        "display_name": "Pokeshell",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
+        "excrement_type": "sand",
+        "excrement_per_cycle": 35.0,
+        "diet_options": {
+            "polluted_dirt": {"amount": 70.0, "unit": "kg"},
+            "rot_pile": {"amount": 70.0, "unit": "kg"},
+        },
+    },
+    "oakshell": {
+        "display_name": "Oakshell",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
+        "excrement_type": "sand",
+        "excrement_per_cycle": 17.5,
+        "diet_options": {
+            "polluted_dirt": {"amount": 70.0, "unit": "kg"},
+            "rot_pile": {"amount": 70.0, "unit": "kg"},
+            "slime": {"amount": 70.0, "unit": "kg"},
+        },
+    },
+    "sanishell": {
+        "display_name": "Sanishell",
+        "drops": {"amount": 0.0, "unit": 0.0},        
+        "lifespan_cycles": 100.0,
+        "juvenile_cycles": 0.0,
+        "reproduction":{
+            "egg_lay_cycles": 0.0,
+            "incubation_cycles": 0.0,
+        },
+        "excrement_type": "sand",
+        "excrement_per_cycle": 10.0,
+        "diet_options": {
+            "polluted_dirt": {"amount": 15.0, "unit": "kg"},
+            "rot_pile": {"amount": 15.0, "unit": "kg"},
+            "slime": {"amount": 15.0, "unit": "kg"},
         },
     },
 }
